@@ -1,5 +1,7 @@
 # What does LoRA change mechanistically?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737256.svg)](https://doi.org/10.5281/zenodo.24737256)
+
 Starter code for the IJCNN 2027 study: **do LoRA's intruder dimensions explain how its circuits differ from full fine-tuning's, and how does rank change that?**
 
 Pipeline for each model:
