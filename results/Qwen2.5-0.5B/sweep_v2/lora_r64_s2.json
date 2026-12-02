@@ -1,0 +1,110 @@
+{
+ "weights": "runs/Qwen2.5-0.5B/sweep/lora_r64_s2",
+ "scales": {
+  "1.0": {
+   "new_facts": {
+    "metric": 20.172852516174316,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.231750845909119,
+    "acc": 0.9775000140070915
+   },
+   "context_copy": {
+    "metric": 9.231697797775269,
+    "acc": 1.0
+   },
+   "factual_recall": {
+    "metric": 13.09383773803711,
+    "acc": 1.0
+   },
+   "still_known": 142,
+   "base_known": 189
+  },
+  "0.7": {
+   "new_facts": {
+    "metric": 20.172852516174316,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.231750845909119,
+    "acc": 0.9775000140070915
+   },
+   "context_copy": {
+    "metric": 9.231697797775269,
+    "acc": 1.0
+   },
+   "factual_recall": {
+    "metric": 13.09383773803711,
+    "acc": 1.0
+   },
+   "still_known": 142,
+   "base_known": 189,
+   "n_intruders_scaled": 0
+  },
+  "0.5": {
+   "new_facts": {
+    "metric": 20.172852516174316,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.231750845909119,
+    "acc": 0.9775000140070915
+   },
+   "context_copy": {
+    "metric": 9.231697797775269,
+    "acc": 1.0
+   },
+   "factual_recall": {
+    "metric": 13.09383773803711,
+    "acc": 1.0
+   },
+   "still_known": 142,
+   "base_known": 189,
+   "n_intruders_scaled": 0
+  },
+  "0.3": {
+   "new_facts": {
+    "metric": 20.172852516174316,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.231750845909119,
+    "acc": 0.9775000140070915
+   },
+   "context_copy": {
+    "metric": 9.231697797775269,
+    "acc": 1.0
+   },
+   "factual_recall": {
+    "metric": 13.09383773803711,
+    "acc": 1.0
+   },
+   "still_known": 142,
+   "base_known": 189,
+   "n_intruders_scaled": 0
+  },
+  "0.0": {
+   "new_facts": {
+    "metric": 20.172852516174316,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.231750845909119,
+    "acc": 0.9775000140070915
+   },
+   "context_copy": {
+    "metric": 9.231697797775269,
+    "acc": 1.0
+   },
+   "factual_recall": {
+    "metric": 13.09383773803711,
+    "acc": 1.0
+   },
+   "still_known": 142,
+   "base_known": 189,
+   "n_intruders_scaled": 0
+  }
+ },
+ "train_acc": 1.0
+}

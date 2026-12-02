@@ -1,0 +1,28 @@
+{
+ "weights": "runs/Qwen2.5-0.5B/sweep_lr2e4/full_s1",
+ "layers": null,
+ "kinds": null,
+ "scales": {
+  "1.0": {
+   "new_facts": {
+    "metric": 22.521960258483887,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 4.158090263605118,
+    "acc": 0.8425000011920929
+   },
+   "context_copy": {
+    "metric": 9.171643614768982,
+    "acc": 0.9675000011920929
+   },
+   "factual_recall": {
+    "metric": 15.266177296638489,
+    "acc": 0.9925000071525574
+   },
+   "still_known": 110,
+   "base_known": 189
+  }
+ },
+ "train_acc": 1.0
+}

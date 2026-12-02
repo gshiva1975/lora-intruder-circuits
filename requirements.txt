@@ -1,0 +1,8 @@
+torch>=2.3
+transformers>=4.45
+peft>=0.12
+# TransformerLens 4.x removed HookedTransformer; this code uses the 3.x API.
+transformer_lens==3.9.0
+tokenizers
+tqdm
+numpy

@@ -1,0 +1,130 @@
+{
+ "weights": "runs/gpt2/sweep/lora_r64_s2",
+ "scales": {
+  "1.0": {
+   "new_facts": {
+    "metric": 22.13310432434082,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 3.714633598923683,
+    "acc": 0.7225000038743019
+   },
+   "greater_than": {
+    "metric": 0.4481579139828682,
+    "acc": 0.7050000131130219
+   },
+   "context_copy": {
+    "metric": 6.440212845802307,
+    "acc": 0.8549999967217445
+   },
+   "factual_recall": {
+    "metric": 11.90641713142395,
+    "acc": 0.9124999940395355
+   },
+   "still_known": 34,
+   "base_known": 140
+  },
+  "0.7": {
+   "new_facts": {
+    "metric": 21.779704570770264,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 4.143936485052109,
+    "acc": 0.7624999955296516
+   },
+   "greater_than": {
+    "metric": 0.43375976011157036,
+    "acc": 0.6925000101327896
+   },
+   "context_copy": {
+    "metric": 6.6833125948905945,
+    "acc": 0.875
+   },
+   "factual_recall": {
+    "metric": 12.24214506149292,
+    "acc": 0.9299999922513962
+   },
+   "still_known": 36,
+   "base_known": 140,
+   "n_intruders_scaled": 13
+  },
+  "0.5": {
+   "new_facts": {
+    "metric": 21.33744215965271,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 4.372788906097412,
+    "acc": 0.7849999889731407
+   },
+   "greater_than": {
+    "metric": 0.4201505780220032,
+    "acc": 0.6925000101327896
+   },
+   "context_copy": {
+    "metric": 6.7731083035469055,
+    "acc": 0.875
+   },
+   "factual_recall": {
+    "metric": 12.401674270629883,
+    "acc": 0.9399999976158142
+   },
+   "still_known": 39,
+   "base_known": 140,
+   "n_intruders_scaled": 13
+  },
+  "0.3": {
+   "new_facts": {
+    "metric": 20.72085452079773,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 4.454224705696106,
+    "acc": 0.8049999997019768
+   },
+   "greater_than": {
+    "metric": 0.4031880758702755,
+    "acc": 0.6875000074505806
+   },
+   "context_copy": {
+    "metric": 6.79958963394165,
+    "acc": 0.8874999955296516
+   },
+   "factual_recall": {
+    "metric": 12.505966544151306,
+    "acc": 0.942500002682209
+   },
+   "still_known": 39,
+   "base_known": 140,
+   "n_intruders_scaled": 13
+  },
+  "0.0": {
+   "new_facts": {
+    "metric": 19.51321578025818,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 4.284032493829727,
+    "acc": 0.8224999979138374
+   },
+   "greater_than": {
+    "metric": 0.3715054430067539,
+    "acc": 0.6724999994039536
+   },
+   "context_copy": {
+    "metric": 6.711762547492981,
+    "acc": 0.8900000005960464
+   },
+   "factual_recall": {
+    "metric": 12.545361876487732,
+    "acc": 0.9450000002980232
+   },
+   "still_known": 41,
+   "base_known": 140,
+   "n_intruders_scaled": 13
+  }
+ },
+ "train_acc": 1.0
+}

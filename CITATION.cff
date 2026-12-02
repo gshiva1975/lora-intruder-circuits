@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Where Do Intruders Strike? Code and results for a circuit-level account of forgetting in LoRA fine-tuning"
+authors:
+  - family-names: "Singh Umakanth"
+    given-names: "Poonam"
+  - family-names: "Singh Shiva"
+    given-names: "Gangadhar"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+keywords:
+  - low-rank adaptation
+  - LoRA
+  - catastrophic forgetting
+  - mechanistic interpretability
+  - circuits

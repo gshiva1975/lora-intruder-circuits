@@ -1,0 +1,28 @@
+{
+ "weights": "runs/Qwen2.5-0.5B/sweep/lora_r4_s2",
+ "layers": null,
+ "kinds": "attn",
+ "scales": {
+  "0.0": {
+   "new_facts": {
+    "metric": 16.457736134529114,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 8.665764331817627,
+    "acc": 0.952500008046627
+   },
+   "context_copy": {
+    "metric": 8.422799825668335,
+    "acc": 0.9975000023841858
+   },
+   "factual_recall": {
+    "metric": 10.838788032531738,
+    "acc": 0.9775000065565109
+   },
+   "still_known": 118,
+   "base_known": 189,
+   "n_intruders_scaled": 0
+  }
+ }
+}

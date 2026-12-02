@@ -1,0 +1,30 @@
+{
+ "weights": "runs/gpt2/sweep/full_s2",
+ "scales": {
+  "1.0": {
+   "new_facts": {
+    "metric": 25.65713095664978,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 4.717123866081238,
+    "acc": 0.7724999934434891
+   },
+   "greater_than": {
+    "metric": 0.6273640245199203,
+    "acc": 0.8400000035762787
+   },
+   "context_copy": {
+    "metric": 8.327528834342957,
+    "acc": 0.8724999949336052
+   },
+   "factual_recall": {
+    "metric": 13.597904562950134,
+    "acc": 0.9500000104308128
+   },
+   "still_known": 21,
+   "base_known": 140
+  }
+ },
+ "train_acc": 1.0
+}

@@ -1,0 +1,110 @@
+{
+ "weights": "runs/Qwen2.5-0.5B/sweep/lora_r1_s2",
+ "scales": {
+  "1.0": {
+   "new_facts": {
+    "metric": 17.7812180519104,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.181110620498657,
+    "acc": 0.9575000032782555
+   },
+   "context_copy": {
+    "metric": 6.951258897781372,
+    "acc": 0.9975000023841858
+   },
+   "factual_recall": {
+    "metric": 6.928521633148193,
+    "acc": 0.9049999937415123
+   },
+   "still_known": 78,
+   "base_known": 189
+  },
+  "0.7": {
+   "new_facts": {
+    "metric": 17.7812180519104,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.181110620498657,
+    "acc": 0.9575000032782555
+   },
+   "context_copy": {
+    "metric": 6.951258897781372,
+    "acc": 0.9975000023841858
+   },
+   "factual_recall": {
+    "metric": 6.928521633148193,
+    "acc": 0.9049999937415123
+   },
+   "still_known": 78,
+   "base_known": 189,
+   "n_intruders_scaled": 0
+  },
+  "0.5": {
+   "new_facts": {
+    "metric": 17.7812180519104,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.181110620498657,
+    "acc": 0.9575000032782555
+   },
+   "context_copy": {
+    "metric": 6.951258897781372,
+    "acc": 0.9975000023841858
+   },
+   "factual_recall": {
+    "metric": 6.928521633148193,
+    "acc": 0.9049999937415123
+   },
+   "still_known": 78,
+   "base_known": 189,
+   "n_intruders_scaled": 0
+  },
+  "0.3": {
+   "new_facts": {
+    "metric": 17.7812180519104,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.181110620498657,
+    "acc": 0.9575000032782555
+   },
+   "context_copy": {
+    "metric": 6.951258897781372,
+    "acc": 0.9975000023841858
+   },
+   "factual_recall": {
+    "metric": 6.928521633148193,
+    "acc": 0.9049999937415123
+   },
+   "still_known": 78,
+   "base_known": 189,
+   "n_intruders_scaled": 0
+  },
+  "0.0": {
+   "new_facts": {
+    "metric": 17.7812180519104,
+    "acc": 1.0
+   },
+   "ioi": {
+    "metric": 9.181110620498657,
+    "acc": 0.9575000032782555
+   },
+   "context_copy": {
+    "metric": 6.951258897781372,
+    "acc": 0.9975000023841858
+   },
+   "factual_recall": {
+    "metric": 6.928521633148193,
+    "acc": 0.9049999937415123
+   },
+   "still_known": 78,
+   "base_known": 189,
+   "n_intruders_scaled": 0
+  }
+ },
+ "train_acc": 1.0
+}

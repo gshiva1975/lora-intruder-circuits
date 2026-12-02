@@ -1,0 +1,15 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# large or private outputs (recreate with the commands in README)
+runs/
+logs/
+results_retired/
+results/check/
+release/
+paper/
+*.zip
